@@ -1,0 +1,452 @@
+\documentclass[pdf,mathserifaspectratio=169]{beamer}
+\usepackage[orientation=landscape,size=custom,width=16,height=9,scale=0.5,debug]{beamerposter}
+\usepackage{etex}
+\usetheme{ltg}
+
+\usepackage{textcomp}
+\usepackage{ifpdf}
+\usepackage{pxfonts}
+\usepackage[american]{babel} 
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[T1]{fontenc}
+\usepackage{relsize}
+\usepackage{amsmath}
+\usepackage{multirow}
+\usepackage{booktabs}
+\usepackage{colortbl}
+\usepackage{xcolor}
+\usepackage{thumbpdf}
+\usepackage{graphicx}
+\usepackage{fancybox}
+\usepackage{hyperref}
+\usepackage{textcomp}
+\usepackage{pdfpages}
+\usepackage{ulem}
+\usepackage{tikz}
+\usetikzlibrary{arrows,shapes,backgrounds}
+\usepackage{pgfplots,pgfplotstable}
+\usepackage{natbib}
+\usepackage{apalike}
+\bibliographystyle{apalike}
+
+\input{macros}
+
+\usepackage{latexsym}
+\usepackage{graphics}
+\usepackage{color}
+\usepackage{fancyvrb}
+\usepackage{adjustbox}
+
+\usepackage{pifont}\newcommand{\cmark}{\ding{51}}\newcommand{\xmark}{\ding{55}}
+
+\definecolor{oe}{rgb}{0,0,1}
+\definecolor{DarkBlue}{rgb}{0.1,0.1,0.5}
+\definecolor{LightGreen}{rgb}{0.1,0.5,0.1}
+\definecolor{DarkGreen}{rgb}{0,0.2,0}
+\definecolor{Red}{rgb}{0.9,0.0,0.1}
+\definecolor{Dandelion}{cmyk}{0,0.25,0.84,0}
+\definecolor{lgray}{gray}{0.85}
+\definecolor{mgray}{gray}{0.4}
+\definecolor{light}{gray}{.2}
+
+\fboxsep 0pt
+\pgfdeclareimage[height=8mm]{logo}{graphics/logo}
+\pgfdeclareimage[height=8mm]{openeurollm}{graphics/openeurollm}
+\usepackage[many]{tcolorbox}
+\usepackage[absolute,overlay]{textpos}
+\setlength{\TPHorizModule}{1mm}
+\setlength{\TPVertModule}{1mm}
+\newcommand{\includelogo}{%
+  \textblockcolor{white}%
+  \begin{textblock}{10}(153,0.25)\pgfuseimage{logo}\end{textblock}}
+\newcommand{\includeopeneurollm}{%
+  \begin{textblock}{10}(143.7,0.25)\pgfuseimage{openeurollm}\end{textblock}}
+
+\begin{document}
+
+%\iffalse
+
+\begin{frame}[fragile,plain]
+  \vskip -1ex
+  \begin{center}
+    \includegraphics[width=.9\textwidth]{graphics/logo+name}\\[2.5ex]
+    \textbf{Stephan Oepen, University of Oslo}\\[1ex]
+    \textcolor{DarkBlue}{\smaller 11.\ desember 2026 -- Ekspertgruppe for kunstig intelligens og grunnleggende sikkerhet}
+  \end{center}
+\end{frame}
+
+\begin{frame}[fragile]\includelogo
+  \frametitle{Språkmodeller, digital suverenitet, nasjonal sikkerhet}
+  \vskip 0ex
+  \begin{columns}
+    \begin{column}{.74\textwidth}
+      \begin{center}
+        \includegraphics[width=.22\textwidth]{graphics/chatgpt}\hskip 2em
+        \includegraphics[width=.22\textwidth]{graphics/copilot}\hskip 2em
+        \includegraphics[width=.22\textwidth]{graphics/claude}
+      \end{center}
+      \pause
+      \begin{block}{Fra ekspertgruppens mandat}
+        \color{DarkBlue}
+        I Nasjonal sikkerhetsstrategi er våre grunnleggende
+        sikkerhets- interesser definert som:
+        et fritt og selvstendig Norge,
+        et sterkt demokrati,
+        et trygt og tillitsfullt samfunn,
+        en åpen og omstillingsdyktig økonomi,
+        et alliert felleskap og samhold i Europa,
+        og en verden som søker løsninger basert på folkeretten.
+      \end{block}
+    \end{column}
+    \pause
+    \begin{column}{.24\textwidth}
+      \begin{center}\fboxsep 0pt
+        \fbox{\includegraphics[width=.94\textwidth]{graphics/anthropic}}\\[1.5ex]
+      \end{center}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+\begin{frame}[fragile]\includelogo
+  \frametitle{Litt om meg selv (Gemma-4-21b-it)}
+  \pause
+  \vskip 1ex
+  \begin{center}
+    \includegraphics[width=0.75\textwidth, trim={0cm 0cm 0cm .8cm}, clip]{graphics/gemma4-oepen-1}\\
+    {\larger\textbf{\ldots}}\\[1.25ex]
+  \end{center}
+\end{frame}
+
+\begin{frame}[fragile]\includelogo
+  \frametitle{``Hallusinering'' er en vedværende utfordring (oktober 2026)}
+  \begin{columns}
+    \begin{column}{0.72\textwidth}
+      \vskip -3ex
+      \begin{center}
+        \includegraphics[width=\textwidth]{graphics/gemma4-oepen-3}\\[-1ex]
+        \pause
+        {\larger\textbf{\ldots}}\\[.75ex]
+        \includegraphics[width=\textwidth]{graphics/gemma4-oepen-4}
+      \end{center}
+    \end{column}
+    \pause
+    \begin{column}{0.28\textwidth}
+      \begin{center}
+        \includegraphics[width=\textwidth]{graphics/schwartz.jpg}
+      \end{center}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+\begin{frame}[fragile]\includelogo
+  \frametitle{5.\ februar:\ Et fornyet og styrket samarbeid}
+  \vskip -1ex
+  \begin{columns}
+    \begin{column}{.7\textwidth}
+      \begin{center}
+        \fbox{\includegraphics[width=.95\textwidth]{graphics/260205}}\\[1.5ex]
+      \end{center}
+    \end{column}
+    \begin{column}{.3\textwidth}
+      \begin{center}
+        \includegraphics[width=.97\textwidth]{graphics/nb.png}\\[1.5ex]
+        \includegraphics[width=.92\textwidth]{graphics/ntnu}\\[1.5ex]
+        \includegraphics[width=.95\textwidth]{graphics/uio}\\[2.5ex]
+        \pause
+        \includegraphics[width=.95\textwidth]{graphics/sigma2}\\[1.5ex]
+        \includegraphics[width=.95\textwidth]{graphics/lcn}\\
+      \end{center}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+\begin{frame}[fragile]\includelogo
+  \frametitle{8.\ juni:\ Nasjonal statusmelding og «Klyngas anbefalinger»}
+  \vskip -1ex
+  \begin{columns}
+    \begin{column}{.6\textwidth}
+      \begin{center}
+        \fbox{\includegraphics[width=.86\textwidth]{graphics/anbefalinger}}\\[1.5ex]
+      \end{center}
+    \end{column}
+    \begin{column}{.4\textwidth}
+      \begin{center}
+        \includegraphics[width=\textwidth]{graphics/qr}\\[.5ex]
+        \color{DarkGreen}{\smaller[3]\url{https://spr\aa kmodellklynge.no/}}\\
+      \end{center}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+\begin{frame}[fragile]\includelogo
+  \frametitle{Høsten 2026:\ Utvidet samarbeid, bredere koordinering}
+  \vskip -1ex
+  \begin{columns}
+    \begin{column}{.3\textwidth}
+      \begin{center}
+        \mbox{\includegraphics[height=1.6cm]{graphics/nr}}\\[.75ex]
+        \mbox{\includegraphics[height=1.1cm]{graphics/simula}}\\[1.5ex]
+        \mbox{\includegraphics[height=1.5cm]{graphics/uib}}\\[2ex]
+        \mbox{\includegraphics[height=1.3cm]{graphics/uis}}\\[.75ex]
+%        \mbox{\includegraphics[height=1.5cm]{graphics/uit}}\\[.5ex]
+      \end{center}
+    \end{column}
+    \begin{column}{.7\textwidth}
+      \begin{center}
+        \fbox{\includegraphics[width=.8\textwidth]{graphics/summit}}
+      \end{center}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+\begin{frame}[fragile]\includelogo
+  \frametitle{Det norske LLM-landskapet i 2026 (noe forenklet)}
+  \pause
+  \vskip -.5ex
+  \begin{block}{KI Norge \& \textit{New Nordics AI} -- KI-basert innovasjon, tilsyn, regulering}
+    \begin{center}
+      \scshape\color{DarkBlue}
+%      ansvarlig ki-utvikling og -bruk i offentlig og privat sektor;\\[.2ex]
+      bred tolkning av ki; ikke fokus på forskning eller språkmodeller.
+    \end{center}
+  \end{block}
+  \pause
+  \begin{block}{Nasjonalbiblioteket -- «Språkmodellfabrikken»}
+    \begin{center}
+      \scshape\color{DarkBlue}
+      utvikling av «produksjons»-modeller for norsk og samiske språk;\\[.2ex]
+      statsbudsjett {\smaller 2025 \& 2026}:\ grunnbevilgning, dog ikke forskning.
+    \end{center}
+  \end{block}
+  \pause
+  %
+  % https://www.forskningsradet.no/nyheter/2025/investere-milliarder-infrastruktur-tungregning/
+  %
+  \begin{block}{Sigma2 -- Styrket GPU-kapasitet og tungregningskompetanse}
+    \begin{center}
+      \scshape\color{DarkBlue}
+      storskala forskningsinfrastruktur avgjørende llm-drivkraft;
+      sammenlignet med finland eller sveits ligger norge langt bak.
+    \end{center}
+  \end{block}
+  \pause
+  \begin{block}{NTNU \& UiO (\& Nasjonalbiblioteket) -- Grunnleggende og anvendt forskning}
+    \begin{center}
+      \scshape\color{red}
+      noe aktivitet i norwai, media futures, integreat, enkeltprosjekter;
+      sterk fragmentering; ingen ki-senter har språkmodeller i fokus.
+    \end{center}
+  \end{block}
+\end{frame}
+
+\begin{frame}[fragile]\includelogo
+  \frametitle{Klyngas anbefalinger (1 av 2)}
+  \pause
+  \vskip 1ex
+  \begin{block}{}
+    \color{DarkBlue}
+    \raisebox{-1ex}{\Huge 1.}\hskip 1em
+    \parbox{0.9\textwidth}{%
+      Igangsette en \alert{hurtigarbeidende prosess mot en helhetlig nasjonal LLM-strategi},
+      med reell involvering av de sentrale norske forskningsmiljøene sammen med øvrige nasjonale aktører.}
+  \end{block}
+  \pause\vskip 1ex
+  \begin{block}{}
+    \color{DarkBlue}
+    \raisebox{-1ex}{\Huge 2.}\hskip 1em
+    \parbox{0.9\textwidth}{%
+      Etablere et \alert{nasjonalt KI-forskningsenter for åpne språkmodeller}
+      som samler aktørene i et faglig fellesskap, med en tilhørende \alert{forskerskole}.
+      I et femårsperspektiv bør det utdannes \alert{15–20 doktorgrader}.}
+  \end{block}
+  \pause\vskip 1ex
+  \begin{block}{}
+    \color{DarkBlue}
+    \raisebox{-1ex}{\Huge 3.}\hskip 1em
+    \parbox{0.9\textwidth}{%
+      \alert{Videreutvikle Sigma2} som nasjonal leverandør av regnekraft,
+      LLM-tjenester og tungregningskompetanse, herunder
+      \alert{utvidet norsk engasjement i europeiske tungregningsinfrastrukturer} som LUMI-AIF og EuroHPC.}
+  \end{block}
+\end{frame}
+
+\begin{frame}[fragile]\includelogo
+  \frametitle{Klyngas anbefalinger (2 av 2)}
+  \vskip 1ex
+  \begin{block}{}
+    \color{DarkBlue}
+    \raisebox{-1ex}{\Huge 4.}\hskip 1em
+    \parbox{0.9\textwidth}{%
+      Stimulere til \alert{nordisk forsknings- og utviklingssamarbeid} gjennom blant annet
+      data- og modelldeling, forskermobilitet, koordinert forskerutdanning,
+      en \alert{årlig nordisk møteplass for forskere og utviklere} av åpne språkmodeller.}
+  \end{block}
+  \pause\vskip 1ex
+  \begin{block}{}
+    \color{DarkBlue}
+    \raisebox{-1ex}{\Huge 5.}\hskip 1em
+    \parbox{0.9\textwidth}{%
+      Utvikle \alert{rettslige og praktiske rammer} for datadeling,
+      som balanserer opphavsrett og personvern med behovene for \alert{trening
+      på storskala data} og for \alert{inspeksjon og validering} av modeller.}
+  \end{block}
+  \pause\vskip 1ex
+  \begin{block}{}
+    \color{DarkBlue}
+    \raisebox{-1ex}{\Huge 6.}\hskip 1em
+    \parbox{0.9\textwidth}{%
+      Etablere norsk medlemskap i det \alert{europeiske \textit{Alliance for Language Technologies}}
+      (ALT-EDIC) og økonomiske rammer for deltakelse fra universitetsmiljøer i
+      \alert{\textit{Digital Europe}--programmet}.}
+  \end{block}
+\end{frame}
+
+\begin{frame}[fragile]\includelogo
+  \frametitle{For eksempel:\ Europas største FoU-initiativ på området}
+  \vskip 1ex
+  \begin{center}
+    \includegraphics[width=.7\textwidth]{graphics/openeurollm}\\[0.5ex]
+  \end{center}
+\end{frame}
+
+\begin{frame}[fragile]\includelogo % oe
+  \frametitle{The Mission: Digital Sovereignity -- Transparent AI}
+  \begin{block}{Linguistic Equity}
+    \begin{center}\color{DarkGreen}
+      \alert{36$^+$ languages}:\ member states, candidate members, close associates;\\[0.5ex]
+      emphasize \alert{multilingual evaluation}:\ new datasets and benchmarks.
+    \end{center}
+  \end{block}
+  \begin{block}{Open Models \& Data}
+    \begin{center}\color{DarkBlue}
+      Share models under \alert{permissive open-source licenses} (e.g.\ Apache 2.0);\\[0.5ex]
+      make \alert{complete and exact training data} generally available for verification.
+    \end{center}
+  \end{block}
+  \begin{block}{Verifiable Openness}
+    \begin{center}\color{DarkGreen}
+      Open-source \& document \alert{full pipeline}:\ code, recipes, results.
+    \end{center}
+  \end{block}
+  \begin{block}{Reusable Infrastructure}
+    \begin{center}\color{DarkBlue}
+      Uniform data management, tools, workflows across EuroHPC ecosystem.
+    \end{center}
+  \end{block}
+\end{frame}
+
+\begin{frame}[fragile]\includelogo % oe
+  \frametitle{The Consortium:\ 21 Partners, 9 European Countries}
+  \begin{center}
+    \vspace*{-2.5ex}
+    \fboxsep 0pt
+    \fbox{\includegraphics[width=\textwidth, page=1, trim={0.6cm 1cm 1.5cm 2cm}, clip]{consortium}}\\[1ex]
+  \end{center}
+\end{frame}
+
+\begin{frame}[fragile]\includelogo % oe
+  \frametitle{The Consortium:\ 21 Partners, 9 European Countries}
+  \begin{center}
+    \vspace*{-2.5ex}
+    \fboxsep 0pt
+    \fbox{\includegraphics[width=\textwidth, page=2, trim={0.6cm 1cm 1.5cm 2cm}, clip]{consortium}}\\[1ex]
+  \end{center}
+\end{frame}
+
+\begin{frame}[fragile]\includelogo % oe
+  \frametitle{The Consortium:\ 21 Partners, 9 European Countries}
+  \begin{center}
+    \vspace*{-2.5ex}
+    \fboxsep 0pt
+    \fbox{\includegraphics[width=\textwidth, page=3, trim={0.6cm 1cm 1.5cm 2cm}, clip]{consortium}}\\[1ex]
+  \end{center}
+\end{frame}
+
+\begin{frame}[fragile]\includelogo % oe
+  \frametitle{The Consortium:\ 21 Partners, 9 European Countries}
+  \begin{center}
+    \vspace*{-2.5ex}
+    \fboxsep 0pt
+    \fbox{\includegraphics[width=\textwidth, page=4, trim={0.6cm 1cm 1.5cm 2cm}, clip]{consortium}}\\[1ex]
+  \end{center}
+\end{frame}
+
+\begin{frame}[fragile]\includelogo
+  \frametitle{Trening ``from scratch'' med maskimal transparens}
+  \pause
+  \vskip 2ex
+  \begin{center}
+    \includegraphics[width=0.9\textwidth]{graphics/prelude-multilingual-evaluation}\\[.5ex]
+    \color{DarkGreen}{\smaller\url{https://huggingface.co/openeurollm/prelude-base}}\\
+  \end{center}
+\end{frame}
+
+\begin{frame}[fragile]\includelogo
+  \frametitle{Regnekraft:\ OpenEuroLLMs GPU-kalkulator}
+  \vskip -1ex
+  \begin{center}
+    \fbox{\includegraphics[width=.9\textwidth]{graphics/kalkulator}}
+  \end{center}
+  \vskip -.5ex
+  \begin{block}{}
+    \begin{center}
+      \scshape\color{red}
+      grunntrening av mellomstor modell krever europeisk samarbeid\\[.2ex]
+      (eller en satsing à la sveits; olivia er om lag {\smaller 1/10}-del av mn{\smaller 5}).
+    \end{center}
+  \end{block}
+\end{frame}
+
+\begin{frame}[fragile]\includelogo
+  \frametitle{Sveits, for eksempel:\ Alps \& Apertus}
+  \vskip 2ex
+  \begin{columns}
+    \begin{column}{.5\textwidth}
+      \begin{center}
+        \fbox{\includegraphics[width=.95\textwidth]{graphics/alps}}\\[1.5ex]
+      \end{center}
+    \end{column}
+    \begin{column}{.5\textwidth}
+      \begin{center}
+        \fbox{\includegraphics[width=.95\textwidth]{graphics/apertus}}\\[1.5ex]
+      \end{center}
+    \end{column}
+  \end{columns}
+  \pause
+  \vskip 5ex
+  \begin{center}
+    \begin{center}
+      \scshape\color{DarkBlue}
+      tre fou-partnere (eth, epfl, cscs); \alert{prioritert gpu-tilgang};\\[.8ex]
+      inntil nylig:\ beste \alert{helt åpne}, \alert{flerspråklige} modeller ({\smaller 9}b \& {\smaller 70}b).
+    \end{center}    
+  \end{center}
+\end{frame}
+
+\begin{frame}[fragile]\includelogo
+  \frametitle{Oppsummering}
+\end{frame}
+
+%
+% three years, about 3800 person months, equivalent to 100 full-time people
+% 38 m€ budget, of which 21 m€ EU contribution
+% by far largest part is salary costs; compute expected from EuroHPC
+%
+
+\begin{frame}[fragile]\includelogo
+  \frametitle{Kontakt}
+  \vskip 0ex
+  \begin{center}
+    \color{DarkGreen}
+    \textbf{Stephan Oepen}\\[.5ex]
+    Language Technology Group\\
+    University of Oslo\\[0.5ex]
+    \texttt{oe@ifi.uio.no}\\[1.5ex]
+    \fbox{\includegraphics[height=20ex]{graphics/qr}}\\
+    \textcolor{DarkGreen}{\url{https://spr\aa kmodellklynge.no/}}\\
+    \textcolor{DarkGreen}{\url{https://www.openeurollm.eu//}}
+  \end{center}
+\end{frame}
+
+\end{document}
